@@ -1,0 +1,41 @@
+# Build & compiler artifacts
+build/
+out/
+cmake-build-*/
+installer/
+dist/
+*.exe
+*.dll
+*.pdb
+*.lib
+*.obj
+*.ilk
+*.exp
+*.tlog
+*.recipe
+*.lastbuildstate
+*.log
+*.tmp
+*.bak
+
+# Visual Studio / IDEs / OS
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.slnx
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets, keys & local agent notes
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.snk
+*.keystore
+*.jks
+AGENTS.md
